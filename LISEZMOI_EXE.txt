@@ -1,0 +1,42 @@
+FactureIA - version installable (.exe)
+======================================
+
+Installation
+------------
+1. Faites un clic droit sur FactureIA_exe.zip, puis "Extraire tout",
+   par exemple dans C:\FactureIA.
+2. Ouvrez le dossier FactureIA et double-cliquez sur FactureIA.exe.
+   Astuce : clic droit sur FactureIA.exe > "Envoyer vers" > "Bureau (créer un raccourci)".
+3. Au premier lancement, créez le compte administrateur.
+
+Si Windows affiche "Windows a protégé votre ordinateur" : cliquez sur
+"Informations complémentaires" puis "Exécuter quand même" (l'exe n'est pas
+signé par un éditeur reconnu).
+
+Ne déplacez pas FactureIA.exe hors de son dossier : il a besoin du
+dossier _internal placé à côté.
+
+Vos données
+-----------
+Factures, base et rapports : %LOCALAPPDATA%\FactureIA\data
+(collez ce chemin dans la barre d'adresse de l'Explorateur).
+Ils ne sont pas dans le dossier de l'exe : remplacer l'exe par une
+nouvelle version ne les efface pas.
+
+Assistant IA (facultatif)
+-------------------------
+Copiez .env.example en .env dans le dossier de FactureIA.exe, puis
+écrivez votre clé après GROQ_API_KEY= (elle commence par gsk_).
+Relancez FactureIA.
+
+Envoi des rapports par e-mail
+-----------------------------
+Connecté en administrateur : barre de gauche > "Envoi des e-mails".
+Collez le mot de passe d'application Gmail (16 lettres), cliquez sur
+Tester puis Enregistrer.
+
+Lecture des factures en image (JPG, PNG)
+----------------------------------------
+Les PDF fonctionnent sans rien installer. Pour les photos de factures,
+installez Tesseract OCR (avec la langue française) :
+https://github.com/UB-Mannheim/tesseract/wiki

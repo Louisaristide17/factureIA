@@ -1,0 +1,21 @@
+# Thème des composants natifs Streamlit (boutons, zone de dépôt, tableaux)
+[theme]
+base = "light"
+primaryColor = "#ED0B72"
+backgroundColor = "#F7F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#16151B"
+font = "sans serif"
+
+[server]
+# Écoute uniquement sur ce poste : l'interface web n'a pas d'écran de
+# connexion, elle ne doit pas être accessible depuis le réseau.
+address = "127.0.0.1"
+maxUploadSize = 20
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,53 @@
+# ─────────────────────────────────────────────────────────────
+#  FactureIA : fichiers à ne JAMAIS envoyer sur GitHub
+# ─────────────────────────────────────────────────────────────
+
+# Secrets (clé Groq, anciens mots de passe e-mail)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets*.json
+
+# Données réelles : factures, base, rapports, exports
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.csv
+rapports/
+exports/
+uploads/
+factures/
+
+# Factures et rapports déposés à la main dans le dossier
+*.pdf
+*.jpg
+*.jpeg
+# (les captures d'écran de démonstration du dossier captures/ restent publiées)
+
+# Environnement Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Fabrication de l'exe (PyInstaller)
+build/
+dist/
+livraison/
+*.zip
+*.exe
+
+# Fichiers de l'éditeur et du système
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
