@@ -1,11 +1,11 @@
 # FactureIA
 
-Application de bureau Windows qui lit, classe et contrôle les factures fournisseurs, avec un assistant IA pour les questionner.
-Pensée pour les entreprises de Côte d'Ivoire (TVA 18 %, montants en FCFA).
+
+FactureIA est une application de bureau pour Windows qui simplifie la gestion des factures grâce à l'intelligence artificielle. Elle lit vos factures PDF, en extrait automatiquement les informations clés (fournisseur, montants, dates), détecte les anomalies et vous présente un tableau de bord clair. Un assistant IA intégré répond à vos questions sur vos dépenses, en français.
 
 Projet réalisé dans le cadre de la formation **Simplon, promo 2026**.
 
-![Écran des factures](captures/desktop_04_factures.png)
+![Écran des factures](captures/inter1.png)
 
 ## Fonctionnalités
 
@@ -19,7 +19,7 @@ Projet réalisé dans le cadre de la formation **Simplon, promo 2026**.
 
 | Tableau de bord | Assistant |
 |---|---|
-| ![Tableau de bord](captures/desktop_05_dashboard.png) | ![Assistant](captures/desktop_09_assistant_reponse.png) |
+| ![Tableau de bord](captures/inter2.png) | ![Assistant](captures/inter3.png) |
 
 ## Technologies
 
